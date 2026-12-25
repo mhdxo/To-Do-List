@@ -17,7 +17,7 @@ A simple, fast, web-based to-do list. Add your tasks, keep track of them, and cl
 
 1. Clone the repository with `git clone https://github.com/mhdxo-66/To-Do-List.git`
 2. Go into the project folder with `cd To-Do-List`
-3. Open the project files inside the `Sources` folder, then open `index.html` in your browser.
+3. Open the project files inside the `src` folder, then open `index.html` in your browser.
 
 You can also serve it with a local server, for example `python -m http.server 8000`, and then visit `http://localhost:8000`.
 
